@@ -1,0 +1,20 @@
+{
+  "name": "pyopenxlsx",
+  "package": "pyopenxlsx",
+  "version": "1.0.0",
+  "title": "مكتبة pyopenxlsx — مكتبة pyopenxlsx للغة APL للغة APL",
+  "description": "مكتبة pyopenxlsx للغة APL. كلمات عربية للغة APL تلف حزمة pyopenxlsx.",
+  "entry": "pyopenxlsx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyopenxlsx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyopenxlsx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyopenxlsx"
+}
