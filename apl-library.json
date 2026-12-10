@@ -3,7 +3,7 @@
  "package": "pyopenxlsx",
  "version": "1.0.0",
  "title": "مكتبة pyopenxlsx للغة APL",
- "description": "مكتبة pyopenxlsx للغة APL. كلمات عربية للغة APL تلف حزمة pyopenxlsx.",
+ "description": "قراءة ملفات Excel وكتابتها بأسماء عربية: الخلايا والمخططات والمرشّحات.",
  "entry": "pyopenxlsx_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
