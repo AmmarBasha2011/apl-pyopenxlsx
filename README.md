@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pyopenxlsx للغة APL
 
 مكتبة pyopenxlsx للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyopenxlsx`.
